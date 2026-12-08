@@ -21,6 +21,7 @@ x
 index.html
 	a0
 		b0
+			bx
 	b1
 	b2
 		b2_2
@@ -37,6 +38,7 @@ index.html
 #d ln
 member.html
 	b0
+		dx
 	b1
 	b2
 		blank
@@ -48,6 +50,7 @@ member.html
 #e ln
 scores.html
 	b0
+		ex
 	b1
 	b2
 		blank
